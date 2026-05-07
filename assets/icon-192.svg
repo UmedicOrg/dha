@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192">
+  <rect width="192" height="192" fill="#171717" rx="24"/>
+  <circle cx="96" cy="96" r="70" fill="#d97757"/>
+  <g fill="#fff" font-family="sans-serif" font-weight="700" font-size="52">
+    <text x="96" y="118" text-anchor="middle">NB</text>
+  </g>
+</svg>

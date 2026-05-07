@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#171717">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Newa Baja">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="application-name" content="Newa Baja">
+  <meta name="format-detection" content="telephone=no,email=no,address=no">
+  <link rel="manifest" href="/manifest.json">
+  <link rel="apple-touch-icon" href="/assets/icon-192.png">
+  <link rel="icon" type="image/png" href="/assets/icon-192.png">
+  <title>Newari Heritage — Digital Library</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Cinzel:wght@400;600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar">
+    <div class="nav-logo">
+      <span class="logo-symbol">𑐣𑐾𑐰𑐵 𑐧𑐵𑐖</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="about.html">About Us</a></li>
+    </ul>
+    <div class="nav-toggle" id="navToggle">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="hero-bg-pattern"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Digital Preservation Project</p>
+      <h1 class="hero-title">Sacred Texts of<br /><em>Newari Culture</em></h1>
+      <p class="hero-subtitle">Explore ancient manuscripts digitized for the modern world. Scroll through history, tradition, and living knowledge.</p>
+      <div class="hero-divider">
+        <span class="divider-gem"></span>
+        <span class="divider-line"></span>
+        <span class="divider-gem"></span>
+      </div>
+    </div>
+  </header>
+
+  <!-- BOOKS SECTION -->
+  <section class="books-section">
+    <div class="section-label">Select a Baja>
+    <h2 class="section-title">Our Collection</h2>
+
+    <div class="books-grid">
+
+      <!-- DHÀ CARD -->
+      <a href="dhaB/index.html" class="book-card dha-card">
+        <div class="card-corner tl"></div>
+        <div class="card-corner tr"></div>
+        <div class="card-corner bl"></div>
+        <div class="card-corner br"></div>
+        <div class="card-icon">
+          <div class="book-spine"></div>
+          <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="40" cy="40" r="30" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 3"/>
+            <path d="M40 18 L46 34 L64 34 L50 44 L56 60 L40 50 L24 60 L30 44 L16 34 L34 34 Z" fill="currentColor" opacity="0.15" stroke="currentColor" stroke-width="1"/>
+            <circle cx="40" cy="40" r="6" fill="currentColor"/>
+          </svg>
+        </div>
+        <div class="card-body">
+          <span class="card-tag">Volume I</span>
+          <h3 class="card-title">Dhà</h3>
+          <p class="card-desc">The foundational text exploring Newari cosmology, ritual practices, and the sacred geometry of the Kathmandu Valley.</p>
+          <div class="card-meta">n
+          </div>
+        </div>
+        <div class="card-cta">
+          <span>Open Book</span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </div>
+        <div class="card-glow"></div>
+      </a>
+
+      <!-- NYAKHIN CARD -->
+      <a href="nyakhin/index.html" class="book-card nyakhin-card">
+        <div class="card-corner tl"></div>
+        <div class="card-corner tr"></div>
+        <div class="card-corner bl"></div>
+        <div class="card-corner br"></div>
+        <div class="card-icon">
+          <div class="book-spine"></div>
+          <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="15" y="15" width="50" height="50" rx="4" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 3"/>
+            <path d="M40 22 Q55 30 55 40 Q55 55 40 58 Q25 55 25 40 Q25 30 40 22Z" fill="currentColor" opacity="0.15" stroke="currentColor" stroke-width="1"/>
+            <path d="M32 40 Q40 28 48 40 Q40 52 32 40Z" fill="currentColor"/>
+          </svg>
+        </div>
+        <div class="card-body">
+          <span class="card-tag">Volume II</span>
+          <h3 class="card-title">Nyakhin</h3>
+          <p class="card-desc">A living anthology of Newari oral traditions, festivals, and the poetic language passed through generations of valley dwellers.</p>
+          <div class="card-meta">
+          </div>
+        </div>
+        <div class="card-cta">
+          <span>Open Book</span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </div>
+        <div class="card-glow"></div>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-pattern"></div>
+    <p class="footer-text">Preserving Newari Heritage, One Page at a Time</p>
+    <p class="footer-sub">© 2026 Nagbhal</p>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('/sw.js')
+          .then(registration => {
+            console.log('Service Worker registered:', registration);
+          })
+          .catch(error => {
+            console.warn('Service Worker registration failed:', error);
+          });
+      });
+    }
+  </script>
+</body>
+</html>/

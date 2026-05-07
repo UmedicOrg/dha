@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#171717">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Newa Baja">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="application-name" content="Newa Baja">
+  <meta name="format-detection" content="telephone=no,email=no,address=no">
+  <link rel="manifest" href="/manifest.json">
+  <link rel="apple-touch-icon" href="/assets/icon-192.png">
+  <link rel="icon" type="image/png" href="/assets/icon-192.png">
+  <title>About Us — Newari Heritage</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Cinzel:wght@400;600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
+  <style>
+    .about-hero {
+      min-height: 50vh;
+      display: flex; align-items: flex-end;
+      padding: 8rem 2rem 4rem;
+      border-bottom: 1px solid rgba(217, 119, 87, 0.12);
+      position: relative;
+    }
+    .about-hero::after {
+      content: '';
+      position: absolute; inset: 0;
+      background: radial-gradient(ellipse 60% 80% at 30% 60%, rgba(217, 119, 87, 0.12), transparent);
+    }
+    .about-hero-content { position: relative; z-index: 1; }
+    .about-section { max-width: 720px; margin: 0 auto; padding: 5rem 2rem; }
+    .about-section p { font-size: 1rem; line-height: 1.9; color: var(--cream-dim); margin-bottom: 1.5rem; font-weight: 300; }
+    .about-section h2 { font-family: 'Cormorant Garamond', serif; font-size: 2rem; color: var(--gold-light); margin: 3rem 0 1rem; }
+    .mission-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.5rem; margin-top: 2rem; }
+    .mission-card { padding: 1.5rem; border: 1px solid rgba(217, 119, 87, 0.12); border-radius: 8px; background: var(--bg-2); }
+    .mission-card .icon { font-size: 1.8rem; margin-bottom: 0.7rem; }
+    .mission-card h3 { font-family: 'Cinzel', serif; font-size: 0.85rem; color: var(--gold); margin-bottom: 0.5rem; letter-spacing: 0.05em; }
+    .mission-card p { font-size: 0.85rem; color: var(--text-muted); line-height: 1.6; margin: 0; }
+  </style>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-logo">
+      <span class="logo-symbol">𑐣𑐾𑐰𑐵</span>
+      <span class="logo-text">Newari Heritage</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="about.html" class="active">About Us</a></li>
+    </ul>
+    <div class="nav-toggle" id="navToggle"><span></span><span></span><span></span></div>
+  </nav>
+
+  <header class="about-hero">
+    <div class="about-hero-content">
+      <p class="hero-eyebrow">Our Story</p>
+      <h1 class="hero-title" style="text-align:left; font-size: clamp(2.5rem,6vw,4rem);">About the<br/><em>Heritage Project</em></h1>
+    </div>
+  </header>
+
+  <section class="about-section">
+    <p>The Newari Heritage Digital Library is a grassroots preservation initiative dedicated to digitizing, translating, and sharing the sacred and cultural texts of the Newar people of the Kathmandu Valley.</p>
+    <p>The Newars are the indigenous inhabitants of the Kathmandu Valley — a civilization stretching back over two millennia, with a rich tradition of art, architecture, music, religion, and literature. Many of these traditions exist only in manuscripts and oral form, at risk of being lost forever.</p>
+
+    <h2>Our Mission</h2>
+    <div class="mission-grid">
+      <div class="mission-card">
+        <div class="icon">📜</div>
+        <h3>Preserve</h3>
+        <p>Digitize rare manuscripts and cultural documents before they are lost to time.</p>
+      </div>
+      <div class="mission-card">
+        <div class="icon">🌍</div>
+        <h3>Share</h3>
+        <p>Make Newari knowledge accessible to descendants, scholars, and the world.</p>
+      </div>
+      <div class="mission-card">
+        <div class="icon">🎨</div>
+        <h3>Celebrate</h3>
+        <p>Honor the extraordinary artistic and intellectual heritage of the Newar people.</p>
+      </div>
+    </div>
+
+    <h2>The Books</h2>
+    <p><strong style="color:var(--cream)">Dhà</strong> — The first volume explores Newari cosmology and ritual, offering insight into how the Newar people understood the sacred geometry of the valley, the gods, and their place in the universe.</p>
+    <p><strong style="color:var(--cream)">Nyakhin</strong> — The second volume is a living anthology: oral poetry, festival traditions, and the poetic language that has flowed through generations of valley life.</p>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-pattern"></div>
+    <p class="footer-text">Preserving Newari Heritage, One Page at a Time</p>
+    <p class="footer-sub">© 2025 Newari Heritage Digital Library</p>
+  </footer>
+  <script src="script.js"></script>
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('/sw.js')
+          .then(registration => {
+            console.log('Service Worker registered:', registration);
+          })
+          .catch(error => {
+            console.warn('Service Worker registration failed:', error);
+          });
+      });
+    }
+  </script>
+</body>
+</html>
